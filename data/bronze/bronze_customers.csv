@@ -1,0 +1,61 @@
+customer_id,full_name,email,country,segment,created_at,_ingested_at,_source_file,_row_hash
+CUST-0001,Chloe Benali,chloe.benali1@example.com,Spain,VIP,2026-12-07T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,f79a67f85fe5764a
+CUST-0002,Lucas Petit,lucas.petit2@example.com,Spain,VIP,2026-08-20T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,0d2511814398c59c
+CUST-0003,Lina Benali,lina.benali3@example.com,USA,Corporate,2026-12-04T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,32225726752c05f6
+CUST-0004,Sophie Alami,sophie.alami4@example.com,France,Consumer,2026-11-14T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,37dab0757c7e2387
+CUST-0005,Youssef Benali,youssef.benali5@example.com,Germany,Small Business,2026-12-08T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,d7373b052890a3eb
+CUST-0006,Chloe Bernard,chloe.bernard6@example.com,UK,Corporate,2026-11-15T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,a6789039b85c575a
+CUST-0007,Emma Thomas,emma.thomas7@example.com,Spain,VIP,2026-07-28T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,95aae2038f3ec5d2
+CUST-0008,Sarah Alami,sarah.alami8@example.com,USA,Consumer,2026-08-08T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,320297128e56f704
+CUST-0009,Alex Moreau,alex.moreau9@example.com,Japan,VIP,2026-07-09T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,82142b00318f1cc0
+CUST-0010,Lucas Alami,lucas.alami10@example.com,Japan,Small Business,2026-07-03T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,c5cfb53bd978a211
+CUST-0011,Lina Benali,lina.benali11@example.com,UK,Small Business,2026-07-13T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,a4c3cbaf78dcbb08
+CUST-0012,Chloe Benali,chloe.benali12@example.com,UK,Corporate,2026-07-16T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,20b9df6c824237d5
+CUST-0013,Emma Smith,emma.smith13@example.com,USA,Corporate,2026-07-11T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,96dd1ec1d735de0a
+CUST-0014,Chloe Moreau,chloe.moreau14@example.com,Spain,Consumer,2026-09-12T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,7d7ef39f049492c4
+CUST-0015,Chloe Benali,chloe.benali15@example.com,Germany,Small Business,2026-10-23T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,ab6303634d9b6b74
+CUST-0016,Sarah Petit,sarahpetit_invalid_email.com,UK,Corporate,2026-07-31T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,398dfb4f87475820
+CUST-0017,Emma Dubois,emma.dubois17@example.com,Spain,Consumer,2026-08-08T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,585c91237bbddb3c
+CUST-0018,Chloe Dubois,chloe.dubois18@example.com,France,VIP,2026-07-17T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,1c4e05191097f3d5
+CUST-0019,Sophie Martin,sophie.martin19@example.com,USA,Small Business,2026-07-21T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,e05c44c8d063a435
+CUST-0020,Adam Benali,adam.benali20@example.com,Canada,Consumer,2026-09-04T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,b8e423d8af610399
+CUST-0021,Chloe Martin,chloe.martin21@example.com,Canada,Small Business,2026-06-26T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,d5140d1cfc4697a3
+CUST-0022,Lina Smith,lina.smith22@example.com,Morocco,VIP,2026-09-23T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,f641c189ab77423a
+CUST-0023,Youssef Thomas,youssef.thomas23@example.com,Morocco,VIP,2026-08-30T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,51af2ad7c95631ee
+CUST-0024,Sophie Smith,sophie.smith24@example.com,UK,VIP,2026-12-06T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,c7ce0dffca9dfd30
+CUST-0025,Chloe Bernard,chloe.bernard25@example.com,Spain,Small Business,2026-10-24T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,e04dde54edaad247
+CUST-0026,Youssef Dubois,youssef.dubois26@example.com,Spain,VIP,2026-07-17T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,c43fa8813567293b
+CUST-0027,Alex Martin,alex.martin27@example.com,Canada,Consumer,2026-09-18T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,8b2991a9436af775
+CUST-0028,Adam Bernard,adambernard_invalid_email.com,Canada,VIP,2026-07-23T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,fbb51c2b700f8dad
+CUST-0029,Adam Rousseau,adam.rousseau29@example.com,USA,VIP,2026-10-07T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,f14f9120b285bfde
+CUST-0030,Emma Moreau,emma.moreau30@example.com,Canada,Small Business,2026-10-03T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,e31208cb976fb364
+CUST-0031,Chloe Benali,chloe.benali31@example.com,UK,Consumer,2026-08-17T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,a4824038f0720ae7
+CUST-0032,Adam Smith,adam.smith32@example.com,USA,Corporate,2026-08-16T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,c93ed74f127ba2af
+CUST-0033,Emma Moreau,emma.moreau33@example.com,Morocco,VIP,2026-11-13T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,5e323ef3f8568da1
+CUST-0034,Mehdi Smith,mehdi.smith34@example.com,Spain,Consumer,2026-11-01T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,451867d920cf57c2
+CUST-0035,Lucas Benali,lucasbenali_invalid_email.com,Canada,Corporate,2026-08-30T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,ebd41dc14dea0322
+CUST-0036,Sarah Dubois,sarahdubois_invalid_email.com,Canada,VIP,2026-06-29T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,af1bbc36e3600868
+CUST-0037,Adam Alami,adam.alami37@example.com,UK,VIP,2026-10-30T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,1b8a7ba9555e5ea8
+CUST-0038,Chloe Smith,chloe.smith38@example.com,Canada,VIP,2026-10-26T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,0f37e92b24a111ec
+CUST-0039,Youssef Petit,youssef.petit39@example.com,France,Corporate,2026-07-02T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,d9fa0a0066bf7afc
+CUST-0040,Lina Bernard,lina.bernard40@example.com,Morocco,Small Business,2026-08-03T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,7879addb41ed9ef8
+CUST-0041,Adam Dubois,adam.dubois41@example.com,Japan,VIP,2026-10-20T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,6ffa979cfbfdf0cb
+CUST-0042,Lina Smith,lina.smith42@example.com,Canada,VIP,2026-11-29T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,06373636355a381d
+CUST-0043,Sophie Dubois,sophie.dubois43@example.com,France,VIP,2026-10-09T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,3887e8f35cfc2a09
+CUST-0044,Lucas Moreau,lucas.moreau44@example.com,Japan,VIP,2026-08-05T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,f9bc478c35ae2d73
+CUST-0045,Sophie Rousseau,sophie.rousseau45@example.com,Spain,Corporate,2026-12-02T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,c462e84d2f7e1618
+CUST-0046,Sophie Thomas,sophie.thomas46@example.com,UK,Corporate,2026-08-02T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,9791da000f36b588
+CUST-0047,Alex Benali,alex.benali47@example.com,Morocco,Consumer,2026-08-19T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,49509801ac144f85
+CUST-0048,Alex Thomas,alex.thomas48@example.com,Germany,Corporate,2026-08-22T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,cb8b4957bc73382b
+CUST-0049,Lina Moreau,lina.moreau49@example.com,Germany,Consumer,2026-06-29T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,44afd95700a5f9e6
+CUST-0050,Emma Smith,emma.smith50@example.com,France,VIP,2026-08-16T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,00e801cb0688c30c
+CUST-0051,Mehdi Smith,mehdi.smith51@example.com,Canada,Corporate,2026-11-23T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,c78c1bf142b90b50
+CUST-0052,Chloe Thomas,chloe.thomas52@example.com,Japan,VIP,2026-11-19T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,4802f06997ee2b75
+CUST-0053,Adam Petit,adam.petit53@example.com,USA,VIP,2026-07-31T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,f9a4826ccb14bf6b
+CUST-0054,Lucas Dubois,lucas.dubois54@example.com,Japan,Small Business,2026-10-21T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,28677f0fde0c3c3a
+CUST-0055,Youssef Petit,youssef.petit55@example.com,Morocco,Corporate,2026-12-12T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,4b32b2d8f0e0d78b
+CUST-0056,Emma Moreau,emma.moreau56@example.com,Japan,Corporate,2026-12-11T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,42a43ed506c16056
+CUST-0057,Lina Martin,lina.martin57@example.com,Morocco,Consumer,2026-07-17T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,b9c54a48dae244b8
+CUST-0058,Mehdi Dubois,mehdi.dubois58@example.com,USA,Small Business,2026-12-12T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,6c1f05af2497635d
+CUST-0059,Emma Rousseau,emma.rousseau59@example.com,Spain,Corporate,2026-11-24T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,ae1ae913b28a67eb
+CUST-0060,Adam Dubois,adam.dubois60@example.com,Canada,Small Business,2026-11-17T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,8ee80b0baa9d3bdb

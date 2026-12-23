@@ -1,0 +1,5 @@
+customer_id,full_name,email,country,segment,created_at,_ingested_at,_source_file,_row_hash,rejection_reason
+CUST-0016,Sarah Petit,sarahpetit_invalid_email.com,UK,Corporate,2026-07-31T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,398dfb4f87475820,Invalid email format: 'sarahpetit_invalid_email.com'
+CUST-0028,Adam Bernard,adambernard_invalid_email.com,Canada,VIP,2026-07-23T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,fbb51c2b700f8dad,Invalid email format: 'adambernard_invalid_email.com'
+CUST-0035,Lucas Benali,lucasbenali_invalid_email.com,Canada,Corporate,2026-08-30T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,ebd41dc14dea0322,Invalid email format: 'lucasbenali_invalid_email.com'
+CUST-0036,Sarah Dubois,sarahdubois_invalid_email.com,Canada,VIP,2026-06-29T21:59:54.057891+00:00,2026-12-23T22:21:22.855368+00:00,customers.json,af1bbc36e3600868,Invalid email format: 'sarahdubois_invalid_email.com'

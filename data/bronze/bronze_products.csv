@@ -1,0 +1,21 @@
+product_id,title,category,price,in_stock,created_at,_ingested_at,_source_file,_row_hash
+PROD-101,Pro Wireless Headphones,Electronics,149.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,c98058b8b8929b4e
+PROD-102,Mechanical Gaming Keyboard,Electronics,89.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,023bf99d9bc65e7e
+PROD-103,Ergonomic Vertical Mouse,Electronics,49.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,37156a2374c75b8c
+PROD-104,4K Ultra HD Monitor 27-inch,Electronics,329.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,ee5f3571be5f135b
+PROD-105,Portable Bluetooth Speaker,Electronics,59.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,9a64e792da28e4c0
+PROD-106,Organic Cotton T-Shirt,Fashion,24.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,57e0a2b4ac5d3840
+PROD-107,Slim-Fit Denim Jeans,Fashion,59.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,6b08aa7957e7b015
+PROD-108,Water-Resistant Windbreaker,Fashion,79.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,eab388d5e0177bb2
+PROD-109,Classic Leather Sneakers,Fashion,89.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,1f0ee911892e09e2
+PROD-110,Thermal Winter Beanie,Fashion,19.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,eee7b7593b2ecc8e
+PROD-111,Stainless Steel Espresso Machine,Home & Kitchen,199.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,b1db725dc554ef45
+PROD-112,Smart Air Purifier HEPA,Home & Kitchen,129.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,c1e2fa7b18e45037
+PROD-113,Non-Stick Ceramic Frying Pan,Home & Kitchen,39.99,True,2026-09-24T21:59:54.056883+00:00,2026-12-23T22:21:22.848345+00:00,products.json,9809d54c705258a5
+PROD-114,Robot Vacuum Cleaner,Home & Kitchen,249.99,True,2026-09-24T21:59:54.057891+00:00,2026-12-23T22:21:22.848345+00:00,products.json,843c4001e2f7c161
+PROD-115,Insulated Travel Tumbler 750ml,Home & Kitchen,22.99,True,2026-09-24T21:59:54.057891+00:00,2026-12-23T22:21:22.848345+00:00,products.json,02955e13bfe5a635
+PROD-116,High-Grip Yoga Mat,Sports & Outdoors,29.99,True,2026-09-24T21:59:54.057891+00:00,2026-12-23T22:21:22.848345+00:00,products.json,268f2218a22a0f03
+PROD-117,Adjustable Dumbbell Set,Sports & Outdoors,119.99,True,2026-09-24T21:59:54.057891+00:00,2026-12-23T22:21:22.848345+00:00,products.json,47dd73a3f4d33a06
+PROD-118,Trail Running Hydration Pack,Sports & Outdoors,49.99,True,2026-09-24T21:59:54.057891+00:00,2026-12-23T22:21:22.848345+00:00,products.json,63ecf5df8881bbc0
+PROD-119,Compact Camping Tent 2P,Sports & Outdoors,139.99,True,2026-09-24T21:59:54.057891+00:00,2026-12-23T22:21:22.848345+00:00,products.json,6ac5783e76e3f91a
+PROD-120,Carbon Fiber Trekking Poles,Sports & Outdoors,34.99,True,2026-09-24T21:59:54.057891+00:00,2026-12-23T22:21:22.848345+00:00,products.json,5ee15ec728b8e6c7

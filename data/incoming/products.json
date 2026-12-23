@@ -1,0 +1,162 @@
+[
+  {
+    "product_id": "PROD-101",
+    "title": "Pro Wireless Headphones",
+    "category": "Electronics",
+    "price": 149.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-102",
+    "title": "Mechanical Gaming Keyboard",
+    "category": "Electronics",
+    "price": 89.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-103",
+    "title": "Ergonomic Vertical Mouse",
+    "category": "Electronics",
+    "price": 49.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-104",
+    "title": "4K Ultra HD Monitor 27-inch",
+    "category": "Electronics",
+    "price": 329.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-105",
+    "title": "Portable Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 59.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-106",
+    "title": "Organic Cotton T-Shirt",
+    "category": "Fashion",
+    "price": 24.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-107",
+    "title": "Slim-Fit Denim Jeans",
+    "category": "Fashion",
+    "price": 59.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-108",
+    "title": "Water-Resistant Windbreaker",
+    "category": "Fashion",
+    "price": 79.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-109",
+    "title": "Classic Leather Sneakers",
+    "category": "Fashion",
+    "price": 89.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-110",
+    "title": "Thermal Winter Beanie",
+    "category": "Fashion",
+    "price": 19.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-111",
+    "title": "Stainless Steel Espresso Machine",
+    "category": "Home & Kitchen",
+    "price": 199.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-112",
+    "title": "Smart Air Purifier HEPA",
+    "category": "Home & Kitchen",
+    "price": 129.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-113",
+    "title": "Non-Stick Ceramic Frying Pan",
+    "category": "Home & Kitchen",
+    "price": 39.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.056883+00:00"
+  },
+  {
+    "product_id": "PROD-114",
+    "title": "Robot Vacuum Cleaner",
+    "category": "Home & Kitchen",
+    "price": 249.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.057891+00:00"
+  },
+  {
+    "product_id": "PROD-115",
+    "title": "Insulated Travel Tumbler 750ml",
+    "category": "Home & Kitchen",
+    "price": 22.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.057891+00:00"
+  },
+  {
+    "product_id": "PROD-116",
+    "title": "High-Grip Yoga Mat",
+    "category": "Sports & Outdoors",
+    "price": 29.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.057891+00:00"
+  },
+  {
+    "product_id": "PROD-117",
+    "title": "Adjustable Dumbbell Set",
+    "category": "Sports & Outdoors",
+    "price": 119.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.057891+00:00"
+  },
+  {
+    "product_id": "PROD-118",
+    "title": "Trail Running Hydration Pack",
+    "category": "Sports & Outdoors",
+    "price": 49.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.057891+00:00"
+  },
+  {
+    "product_id": "PROD-119",
+    "title": "Compact Camping Tent 2P",
+    "category": "Sports & Outdoors",
+    "price": 139.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.057891+00:00"
+  },
+  {
+    "product_id": "PROD-120",
+    "title": "Carbon Fiber Trekking Poles",
+    "category": "Sports & Outdoors",
+    "price": 34.99,
+    "in_stock": true,
+    "created_at": "2026-09-24T21:59:54.057891+00:00"
+  }
+]

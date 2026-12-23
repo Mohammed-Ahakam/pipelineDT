@@ -1,0 +1,81 @@
+{
+  "completed_steps": [
+    "bronze",
+    "silver",
+    "quality",
+    "gold"
+  ],
+  "updated_at": "2026-12-23T22:21:28.373350+00:00",
+  "step_info": {
+    "bronze": {
+      "products": 20,
+      "customers": 60,
+      "orders": 635,
+      "events": 1820,
+      "total_records": 2535
+    },
+    "silver": {
+      "valid_records": 2436,
+      "quarantined_records": 99,
+      "quarantine_rate_pct": 3.91,
+      "details": {
+        "products": {
+          "valid": 20,
+          "quarantine": 0
+        },
+        "customers": {
+          "valid": 56,
+          "quarantine": 4
+        },
+        "orders": {
+          "valid": 540,
+          "quarantine": 95
+        },
+        "events": {
+          "valid": 1820,
+          "quarantine": 0
+        }
+      }
+    },
+    "quality": {
+      "timestamp": "2026-12-23T23:21:26.353347",
+      "overall_quality_score": 96.09,
+      "overall_quarantine_rate": 3.91,
+      "dataset_metrics": {
+        "products": {
+          "valid": 20,
+          "quarantined": 0,
+          "quarantine_rate_pct": 0.0,
+          "status": "PASS"
+        },
+        "customers": {
+          "valid": 56,
+          "quarantined": 4,
+          "quarantine_rate_pct": 6.67,
+          "status": "PASS"
+        },
+        "orders": {
+          "valid": 540,
+          "quarantined": 95,
+          "quarantine_rate_pct": 14.96,
+          "status": "PASS"
+        },
+        "events": {
+          "valid": 1820,
+          "quarantined": 0,
+          "quarantine_rate_pct": 0.0,
+          "status": "PASS"
+        }
+      },
+      "pipeline_gate": "PASSED",
+      "pipeline_has_data": true,
+      "datasets_within_threshold": true
+    },
+    "gold": {
+      "dim_products": 20,
+      "dim_customers": 56,
+      "fact_orders": 540,
+      "fact_web_events": 1820
+    }
+  }
+}

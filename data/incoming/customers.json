@@ -1,0 +1,482 @@
+[
+  {
+    "customer_id": "CUST-0001",
+    "full_name": "Chloe Benali",
+    "email": "chloe.benali1@example.com",
+    "country": "Spain",
+    "segment": "VIP",
+    "created_at": "2026-12-07T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0002",
+    "full_name": "Lucas Petit",
+    "email": "lucas.petit2@example.com",
+    "country": "Spain",
+    "segment": "VIP",
+    "created_at": "2026-08-20T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0003",
+    "full_name": "Lina Benali",
+    "email": "lina.benali3@example.com",
+    "country": "USA",
+    "segment": "Corporate",
+    "created_at": "2026-12-04T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0004",
+    "full_name": "Sophie Alami",
+    "email": "sophie.alami4@example.com",
+    "country": "France",
+    "segment": "Consumer",
+    "created_at": "2026-11-14T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0005",
+    "full_name": "Youssef Benali",
+    "email": "youssef.benali5@example.com",
+    "country": "Germany",
+    "segment": "Small Business",
+    "created_at": "2026-12-08T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0006",
+    "full_name": "Chloe Bernard",
+    "email": "chloe.bernard6@example.com",
+    "country": "UK",
+    "segment": "Corporate",
+    "created_at": "2026-11-15T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0007",
+    "full_name": "Emma Thomas",
+    "email": "emma.thomas7@example.com",
+    "country": "Spain",
+    "segment": "VIP",
+    "created_at": "2026-07-28T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0008",
+    "full_name": "Sarah Alami",
+    "email": "sarah.alami8@example.com",
+    "country": "USA",
+    "segment": "Consumer",
+    "created_at": "2026-08-08T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0009",
+    "full_name": "Alex Moreau",
+    "email": "alex.moreau9@example.com",
+    "country": "Japan",
+    "segment": "VIP",
+    "created_at": "2026-07-09T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0010",
+    "full_name": "Lucas Alami",
+    "email": "lucas.alami10@example.com",
+    "country": "Japan",
+    "segment": "Small Business",
+    "created_at": "2026-07-03T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0011",
+    "full_name": "Lina Benali",
+    "email": "lina.benali11@example.com",
+    "country": "UK",
+    "segment": "Small Business",
+    "created_at": "2026-07-13T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0012",
+    "full_name": "Chloe Benali",
+    "email": "chloe.benali12@example.com",
+    "country": "UK",
+    "segment": "Corporate",
+    "created_at": "2026-07-16T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0013",
+    "full_name": "Emma Smith",
+    "email": "emma.smith13@example.com",
+    "country": "USA",
+    "segment": "Corporate",
+    "created_at": "2026-07-11T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0014",
+    "full_name": "Chloe Moreau",
+    "email": "chloe.moreau14@example.com",
+    "country": "Spain",
+    "segment": "Consumer",
+    "created_at": "2026-09-12T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0015",
+    "full_name": "Chloe Benali",
+    "email": "chloe.benali15@example.com",
+    "country": "Germany",
+    "segment": "Small Business",
+    "created_at": "2026-10-23T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0016",
+    "full_name": "Sarah Petit",
+    "email": "sarahpetit_invalid_email.com",
+    "country": "UK",
+    "segment": "Corporate",
+    "created_at": "2026-07-31T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0017",
+    "full_name": "Emma Dubois",
+    "email": "emma.dubois17@example.com",
+    "country": "Spain",
+    "segment": "Consumer",
+    "created_at": "2026-08-08T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0018",
+    "full_name": "Chloe Dubois",
+    "email": "chloe.dubois18@example.com",
+    "country": "France",
+    "segment": "VIP",
+    "created_at": "2026-07-17T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0019",
+    "full_name": "Sophie Martin",
+    "email": "sophie.martin19@example.com",
+    "country": "USA",
+    "segment": "Small Business",
+    "created_at": "2026-07-21T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0020",
+    "full_name": "Adam Benali",
+    "email": "adam.benali20@example.com",
+    "country": "Canada",
+    "segment": "Consumer",
+    "created_at": "2026-09-04T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0021",
+    "full_name": "Chloe Martin",
+    "email": "chloe.martin21@example.com",
+    "country": "Canada",
+    "segment": "Small Business",
+    "created_at": "2026-06-26T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0022",
+    "full_name": "Lina Smith",
+    "email": "lina.smith22@example.com",
+    "country": "Morocco",
+    "segment": "VIP",
+    "created_at": "2026-09-23T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0023",
+    "full_name": "Youssef Thomas",
+    "email": "youssef.thomas23@example.com",
+    "country": "Morocco",
+    "segment": "VIP",
+    "created_at": "2026-08-30T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0024",
+    "full_name": "Sophie Smith",
+    "email": "sophie.smith24@example.com",
+    "country": "UK",
+    "segment": "VIP",
+    "created_at": "2026-12-06T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0025",
+    "full_name": "Chloe Bernard",
+    "email": "chloe.bernard25@example.com",
+    "country": "Spain",
+    "segment": "Small Business",
+    "created_at": "2026-10-24T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0026",
+    "full_name": "Youssef Dubois",
+    "email": "youssef.dubois26@example.com",
+    "country": "Spain",
+    "segment": "VIP",
+    "created_at": "2026-07-17T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0027",
+    "full_name": "Alex Martin",
+    "email": "alex.martin27@example.com",
+    "country": "Canada",
+    "segment": "Consumer",
+    "created_at": "2026-09-18T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0028",
+    "full_name": "Adam Bernard",
+    "email": "adambernard_invalid_email.com",
+    "country": "Canada",
+    "segment": "VIP",
+    "created_at": "2026-07-23T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0029",
+    "full_name": "Adam Rousseau",
+    "email": "adam.rousseau29@example.com",
+    "country": "USA",
+    "segment": "VIP",
+    "created_at": "2026-10-07T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0030",
+    "full_name": "Emma Moreau",
+    "email": "emma.moreau30@example.com",
+    "country": "Canada",
+    "segment": "Small Business",
+    "created_at": "2026-10-03T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0031",
+    "full_name": "Chloe Benali",
+    "email": "chloe.benali31@example.com",
+    "country": "UK",
+    "segment": "Consumer",
+    "created_at": "2026-08-17T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0032",
+    "full_name": "Adam Smith",
+    "email": "adam.smith32@example.com",
+    "country": "USA",
+    "segment": "Corporate",
+    "created_at": "2026-08-16T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0033",
+    "full_name": "Emma Moreau",
+    "email": "emma.moreau33@example.com",
+    "country": "Morocco",
+    "segment": "VIP",
+    "created_at": "2026-11-13T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0034",
+    "full_name": "Mehdi Smith",
+    "email": "mehdi.smith34@example.com",
+    "country": "Spain",
+    "segment": "Consumer",
+    "created_at": "2026-11-01T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0035",
+    "full_name": "Lucas Benali",
+    "email": "lucasbenali_invalid_email.com",
+    "country": "Canada",
+    "segment": "Corporate",
+    "created_at": "2026-08-30T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0036",
+    "full_name": "Sarah Dubois",
+    "email": "sarahdubois_invalid_email.com",
+    "country": "Canada",
+    "segment": "VIP",
+    "created_at": "2026-06-29T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0037",
+    "full_name": "Adam Alami",
+    "email": "adam.alami37@example.com",
+    "country": "UK",
+    "segment": "VIP",
+    "created_at": "2026-10-30T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0038",
+    "full_name": "Chloe Smith",
+    "email": "chloe.smith38@example.com",
+    "country": "Canada",
+    "segment": "VIP",
+    "created_at": "2026-10-26T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0039",
+    "full_name": "Youssef Petit",
+    "email": "youssef.petit39@example.com",
+    "country": "France",
+    "segment": "Corporate",
+    "created_at": "2026-07-02T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0040",
+    "full_name": "Lina Bernard",
+    "email": "lina.bernard40@example.com",
+    "country": "Morocco",
+    "segment": "Small Business",
+    "created_at": "2026-08-03T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0041",
+    "full_name": "Adam Dubois",
+    "email": "adam.dubois41@example.com",
+    "country": "Japan",
+    "segment": "VIP",
+    "created_at": "2026-10-20T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0042",
+    "full_name": "Lina Smith",
+    "email": "lina.smith42@example.com",
+    "country": "Canada",
+    "segment": "VIP",
+    "created_at": "2026-11-29T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0043",
+    "full_name": "Sophie Dubois",
+    "email": "sophie.dubois43@example.com",
+    "country": "France",
+    "segment": "VIP",
+    "created_at": "2026-10-09T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0044",
+    "full_name": "Lucas Moreau",
+    "email": "lucas.moreau44@example.com",
+    "country": "Japan",
+    "segment": "VIP",
+    "created_at": "2026-08-05T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0045",
+    "full_name": "Sophie Rousseau",
+    "email": "sophie.rousseau45@example.com",
+    "country": "Spain",
+    "segment": "Corporate",
+    "created_at": "2026-12-02T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0046",
+    "full_name": "Sophie Thomas",
+    "email": "sophie.thomas46@example.com",
+    "country": "UK",
+    "segment": "Corporate",
+    "created_at": "2026-08-02T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0047",
+    "full_name": "Alex Benali",
+    "email": "alex.benali47@example.com",
+    "country": "Morocco",
+    "segment": "Consumer",
+    "created_at": "2026-08-19T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0048",
+    "full_name": "Alex Thomas",
+    "email": "alex.thomas48@example.com",
+    "country": "Germany",
+    "segment": "Corporate",
+    "created_at": "2026-08-22T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0049",
+    "full_name": "Lina Moreau",
+    "email": "lina.moreau49@example.com",
+    "country": "Germany",
+    "segment": "Consumer",
+    "created_at": "2026-06-29T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0050",
+    "full_name": "Emma Smith",
+    "email": "emma.smith50@example.com",
+    "country": "France",
+    "segment": "VIP",
+    "created_at": "2026-08-16T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0051",
+    "full_name": "Mehdi Smith",
+    "email": "mehdi.smith51@example.com",
+    "country": "Canada",
+    "segment": "Corporate",
+    "created_at": "2026-11-23T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0052",
+    "full_name": "Chloe Thomas",
+    "email": "chloe.thomas52@example.com",
+    "country": "Japan",
+    "segment": "VIP",
+    "created_at": "2026-11-19T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0053",
+    "full_name": "Adam Petit",
+    "email": "adam.petit53@example.com",
+    "country": "USA",
+    "segment": "VIP",
+    "created_at": "2026-07-31T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0054",
+    "full_name": "Lucas Dubois",
+    "email": "lucas.dubois54@example.com",
+    "country": "Japan",
+    "segment": "Small Business",
+    "created_at": "2026-10-21T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0055",
+    "full_name": "Youssef Petit",
+    "email": "youssef.petit55@example.com",
+    "country": "Morocco",
+    "segment": "Corporate",
+    "created_at": "2026-12-12T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0056",
+    "full_name": "Emma Moreau",
+    "email": "emma.moreau56@example.com",
+    "country": "Japan",
+    "segment": "Corporate",
+    "created_at": "2026-12-11T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0057",
+    "full_name": "Lina Martin",
+    "email": "lina.martin57@example.com",
+    "country": "Morocco",
+    "segment": "Consumer",
+    "created_at": "2026-07-17T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0058",
+    "full_name": "Mehdi Dubois",
+    "email": "mehdi.dubois58@example.com",
+    "country": "USA",
+    "segment": "Small Business",
+    "created_at": "2026-12-12T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0059",
+    "full_name": "Emma Rousseau",
+    "email": "emma.rousseau59@example.com",
+    "country": "Spain",
+    "segment": "Corporate",
+    "created_at": "2026-11-24T21:59:54.057891+00:00"
+  },
+  {
+    "customer_id": "CUST-0060",
+    "full_name": "Adam Dubois",
+    "email": "adam.dubois60@example.com",
+    "country": "Canada",
+    "segment": "Small Business",
+    "created_at": "2026-11-17T21:59:54.057891+00:00"
+  }
+]

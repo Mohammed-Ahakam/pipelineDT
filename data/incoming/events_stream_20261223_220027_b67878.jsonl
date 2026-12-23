@@ -1,0 +1,5 @@
+{"event_id": "EVT-STREAM-7d9b9bfb33", "session_id": "SES-9203", "customer_id": "CUST-0054", "event_type": "page_view", "product_id": "PROD-104", "url": "/products", "device": "tablet", "timestamp": "2026-12-23T22:00:26.429162+00:00"}
+{"event_id": "EVT-STREAM-265475de18", "session_id": "SES-5840", "customer_id": "CUST-0044", "event_type": "search", "product_id": "PROD-108", "url": "/products", "device": "tablet", "timestamp": "2026-12-23T22:00:26.633735+00:00"}
+{"event_id": "EVT-STREAM-88692df650", "session_id": "SES-9689", "customer_id": "CUST-0022", "event_type": "view_item", "product_id": "PROD-103", "url": "/products", "device": "tablet", "timestamp": "2026-12-23T22:00:26.834640+00:00"}
+{"event_id": "EVT-STREAM-a0366ab06b", "session_id": "SES-1639", "customer_id": "CUST-0007", "event_type": "page_view", "product_id": "PROD-119", "url": "/products", "device": "mobile", "timestamp": "2026-12-23T22:00:27.035407+00:00"}
+{"event_id": "EVT-STREAM-f5a3d4912c", "session_id": "SES-4047", "customer_id": "CUST-0051", "event_type": "search", "product_id": "PROD-105", "url": "/products", "device": "tablet", "timestamp": "2026-12-23T22:00:27.236826+00:00"}

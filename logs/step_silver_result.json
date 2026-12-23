@@ -1,0 +1,1 @@
+{"valid_records": 2436, "quarantined_records": 99, "quarantine_rate_pct": 3.91, "details": {"products": {"valid": 20, "quarantine": 0}, "customers": {"valid": 56, "quarantine": 4}, "orders": {"valid": 540, "quarantine": 95}, "events": {"valid": 1820, "quarantine": 0}}}

@@ -1,0 +1,114 @@
+2026-12-23 22:59:59,963 | INFO | shoppulse.pipeline | PIPELINE : debut (retries=0, timeout=120.0s, resume=False)
+2026-12-23 22:59:59,995 | INFO | shoppulse.pipeline | TACHE bronze : debut (tentative 1/1, processus separe)
+2026-12-23 23:00:01,679 | INFO | shoppulse.pipeline | TACHE bronze : succes en 1.68s
+2026-12-23 23:00:01,688 | INFO | shoppulse.pipeline | CHECKPOINT : etape bronze terminee et memorisee
+2026-12-23 23:00:01,729 | INFO | shoppulse.pipeline | TACHE silver : debut (tentative 1/1, processus separe)
+2026-12-23 23:00:01,901 | WARNING | shoppulse.pipeline | TACHE silver : echec tentative 1 : Tache silver en echec : RuntimeError: Panne simulee a l'etape silver
+2026-12-23 23:00:01,901 | ERROR | shoppulse.pipeline | TACHE silver : abandon apres 1 tentative(s)
+2026-12-23 23:00:01,906 | ERROR | shoppulse.pipeline | PIPELINE : echec (Tache silver en echec : RuntimeError: Panne simulee a l'etape silver). Relancer avec --resume pour reprendre depuis le checkpoint.
+2026-12-23 23:00:07,116 | INFO | shoppulse.pipeline | REPRISE : etapes deja terminees = ['bronze']
+2026-12-23 23:00:07,130 | INFO | shoppulse.pipeline | PIPELINE : debut (retries=2, timeout=120.0s, resume=True)
+2026-12-23 23:00:07,195 | INFO | shoppulse.pipeline | REPRISE : etape bronze deja terminee, sautee
+2026-12-23 23:00:07,296 | INFO | shoppulse.pipeline | TACHE silver : debut (tentative 1/3, processus separe)
+2026-12-23 23:00:08,971 | INFO | shoppulse.pipeline | CONTRAT products : schema conforme (version 1.0)
+2026-12-23 23:00:08,982 | INFO | shoppulse.pipeline | CONTRAT customers : schema conforme (version 1.0)
+2026-12-23 23:00:09,001 | WARNING | shoppulse.pipeline | CONTRAT [orders] colonne order_timestamp : 8 date(s) illisible(s)
+2026-12-23 23:00:09,037 | INFO | shoppulse.pipeline | CONTRAT events : schema conforme (version 1.0)
+2026-12-23 23:00:09,230 | INFO | shoppulse.pipeline | TACHE silver : succes en 1.93s
+2026-12-23 23:00:09,239 | INFO | shoppulse.pipeline | CHECKPOINT : etape silver terminee et memorisee
+2026-12-23 23:00:09,254 | INFO | shoppulse.pipeline | TACHE quality : debut (tentative 1/3, processus separe)
+2026-12-23 23:00:10,834 | INFO | shoppulse.pipeline | TACHE quality : succes en 1.58s
+2026-12-23 23:00:10,844 | INFO | shoppulse.pipeline | CHECKPOINT : etape quality terminee et memorisee
+2026-12-23 23:00:10,938 | INFO | shoppulse.pipeline | QUALITE : score=96.09 porte=PASSED
+2026-12-23 23:00:10,962 | INFO | shoppulse.pipeline | TACHE gold : debut (tentative 1/3, processus separe)
+2026-12-23 23:00:12,809 | INFO | shoppulse.pipeline | TACHE gold : succes en 1.85s
+2026-12-23 23:00:12,819 | INFO | shoppulse.pipeline | CHECKPOINT : etape gold terminee et memorisee
+2026-12-23 23:00:12,832 | INFO | shoppulse.pipeline | PIPELINE : succes en 5.70s
+2026-12-23 23:00:17,368 | INFO | shoppulse.pipeline | TACHE demo-retry : debut (tentative 1/4)
+2026-12-23 23:00:17,369 | WARNING | shoppulse.pipeline | TACHE demo-retry : echec tentative 1 : echec simule numero 1
+2026-12-23 23:00:17,369 | INFO | shoppulse.pipeline | TACHE demo-retry : nouvelle tentative dans 0.2s (retry)
+2026-12-23 23:00:17,571 | INFO | shoppulse.pipeline | TACHE demo-retry : debut (tentative 2/4)
+2026-12-23 23:00:17,572 | WARNING | shoppulse.pipeline | TACHE demo-retry : echec tentative 2 : echec simule numero 2
+2026-12-23 23:00:17,588 | INFO | shoppulse.pipeline | TACHE demo-retry : nouvelle tentative dans 0.2s (retry)
+2026-12-23 23:00:17,810 | INFO | shoppulse.pipeline | TACHE demo-retry : debut (tentative 3/4)
+2026-12-23 23:00:17,810 | INFO | shoppulse.pipeline | TACHE demo-retry : succes en 0.00s
+2026-12-23 23:00:17,837 | INFO | shoppulse.pipeline | TACHE demo-timeout : debut (tentative 1/1, processus separe)
+2026-12-23 23:00:18,377 | WARNING | shoppulse.pipeline | TACHE demo-timeout : echec tentative 1 : Tache demo-timeout depasse le timeout de 0.5s (processus termine apres 0.54s)
+2026-12-23 23:00:18,377 | ERROR | shoppulse.pipeline | TACHE demo-timeout : abandon apres 1 tentative(s)
+2026-12-23 23:00:24,346 | INFO | shoppulse.pipeline | STREAM producteur : evenement 1/5 emis (view_item)
+2026-12-23 23:00:24,548 | INFO | shoppulse.pipeline | STREAM producteur : evenement 2/5 emis (view_item)
+2026-12-23 23:00:24,749 | INFO | shoppulse.pipeline | STREAM producteur : evenement 3/5 emis (add_to_cart)
+2026-12-23 23:00:24,951 | INFO | shoppulse.pipeline | STREAM producteur : evenement 4/5 emis (search)
+2026-12-23 23:00:25,151 | INFO | shoppulse.pipeline | STREAM producteur : evenement 5/5 emis (page_view)
+2026-12-23 23:00:25,371 | INFO | shoppulse.pipeline | STREAM consommateur : 5 evenements deposes dans data/incoming/events_stream_20261223_220025_81fd7d.jsonl (Bronze -> Silver -> Gold au prochain run)
+2026-12-23 23:00:25,372 | INFO | shoppulse.pipeline | STREAM consommateur : 5 nouveaux evenements traites, offset 0 -> 1175
+2026-12-23 23:00:25,378 | INFO | shoppulse.pipeline | STREAM micro-lot : 5 produits, 5 consommes, total consomme = 5
+2026-12-23 23:00:25,387 | INFO | shoppulse.pipeline | STREAM producteur : evenement 1/5 emis (purchase)
+2026-12-23 23:00:25,589 | INFO | shoppulse.pipeline | STREAM producteur : evenement 2/5 emis (search)
+2026-12-23 23:00:25,790 | INFO | shoppulse.pipeline | STREAM producteur : evenement 3/5 emis (search)
+2026-12-23 23:00:25,992 | INFO | shoppulse.pipeline | STREAM producteur : evenement 4/5 emis (checkout)
+2026-12-23 23:00:26,193 | INFO | shoppulse.pipeline | STREAM producteur : evenement 5/5 emis (view_item)
+2026-12-23 23:00:26,411 | INFO | shoppulse.pipeline | STREAM consommateur : 5 evenements deposes dans data/incoming/events_stream_20261223_220026_5bbc48.jsonl (Bronze -> Silver -> Gold au prochain run)
+2026-12-23 23:00:26,412 | INFO | shoppulse.pipeline | STREAM consommateur : 5 nouveaux evenements traites, offset 1175 -> 2343
+2026-12-23 23:00:26,415 | INFO | shoppulse.pipeline | STREAM micro-lot : 5 produits, 5 consommes, total consomme = 10
+2026-12-23 23:00:26,429 | INFO | shoppulse.pipeline | STREAM producteur : evenement 1/5 emis (page_view)
+2026-12-23 23:00:26,633 | INFO | shoppulse.pipeline | STREAM producteur : evenement 2/5 emis (search)
+2026-12-23 23:00:26,834 | INFO | shoppulse.pipeline | STREAM producteur : evenement 3/5 emis (view_item)
+2026-12-23 23:00:27,035 | INFO | shoppulse.pipeline | STREAM producteur : evenement 4/5 emis (page_view)
+2026-12-23 23:00:27,236 | INFO | shoppulse.pipeline | STREAM producteur : evenement 5/5 emis (search)
+2026-12-23 23:00:27,454 | INFO | shoppulse.pipeline | STREAM consommateur : 5 evenements deposes dans data/incoming/events_stream_20261223_220027_b67878.jsonl (Bronze -> Silver -> Gold au prochain run)
+2026-12-23 23:00:27,456 | INFO | shoppulse.pipeline | STREAM consommateur : 5 nouveaux evenements traites, offset 2343 -> 3512
+2026-12-23 23:00:27,470 | INFO | shoppulse.pipeline | STREAM micro-lot : 5 produits, 5 consommes, total consomme = 15
+2026-12-23 23:00:27,475 | INFO | shoppulse.pipeline | STREAM producteur : evenement 1/5 emis (page_view)
+2026-12-23 23:00:27,690 | INFO | shoppulse.pipeline | STREAM producteur : evenement 2/5 emis (purchase)
+2026-12-23 23:00:27,892 | INFO | shoppulse.pipeline | STREAM producteur : evenement 3/5 emis (purchase)
+2026-12-23 23:00:28,094 | INFO | shoppulse.pipeline | STREAM producteur : evenement 4/5 emis (view_item)
+2026-12-23 23:00:28,295 | INFO | shoppulse.pipeline | STREAM producteur : evenement 5/5 emis (purchase)
+2026-12-23 23:00:28,514 | INFO | shoppulse.pipeline | STREAM consommateur : 5 evenements deposes dans data/incoming/events_stream_20261223_220028_51d08d.jsonl (Bronze -> Silver -> Gold au prochain run)
+2026-12-23 23:00:28,515 | INFO | shoppulse.pipeline | STREAM consommateur : 5 nouveaux evenements traites, offset 3512 -> 4684
+2026-12-23 23:00:28,518 | INFO | shoppulse.pipeline | STREAM micro-lot : 5 produits, 5 consommes, total consomme = 20
+2026-12-23 23:00:46,630 | INFO | shoppulse.pipeline | SQL SOURCE : base de demonstration creee (30 lignes) : D:\module\pipelinedesdoonnes\Project-Cyber4\shopPulse\data\source\source_orders.db
+2026-12-23 23:00:46,642 | INFO | shoppulse.pipeline | INGESTION SQL : 30 lignes extraites (id 0 -> 30) vers orders_sql_20261223_220046_636902.csv
+2026-12-23 23:03:05,740 | INFO | shoppulse.pipeline | INGESTION API : 5 commandes recuperees depuis http://127.0.0.1:8000/api/v1/external/orders vers orders_api_pull_20261223_220305_732139.csv
+2026-12-23 23:03:10,351 | INFO | shoppulse.pipeline | PIPELINE : debut (retries=2, timeout=120.0s, resume=False)
+2026-12-23 23:03:10,363 | INFO | shoppulse.pipeline | TACHE bronze : debut (tentative 1/3, processus separe)
+2026-12-23 23:03:12,027 | INFO | shoppulse.pipeline | TACHE bronze : succes en 1.66s
+2026-12-23 23:03:12,035 | INFO | shoppulse.pipeline | CHECKPOINT : etape bronze terminee et memorisee
+2026-12-23 23:03:12,045 | INFO | shoppulse.pipeline | TACHE silver : debut (tentative 1/3, processus separe)
+2026-12-23 23:03:13,518 | INFO | shoppulse.pipeline | CONTRAT products : schema conforme (version 1.0)
+2026-12-23 23:03:13,528 | INFO | shoppulse.pipeline | CONTRAT customers : schema conforme (version 1.0)
+2026-12-23 23:03:13,543 | WARNING | shoppulse.pipeline | CONTRAT [orders] colonne order_timestamp : 8 date(s) illisible(s)
+2026-12-23 23:03:13,563 | INFO | shoppulse.pipeline | CONTRAT events : schema conforme (version 1.0)
+2026-12-23 23:03:13,741 | INFO | shoppulse.pipeline | TACHE silver : succes en 1.70s
+2026-12-23 23:03:13,748 | INFO | shoppulse.pipeline | CHECKPOINT : etape silver terminee et memorisee
+2026-12-23 23:03:13,762 | INFO | shoppulse.pipeline | TACHE quality : debut (tentative 1/3, processus separe)
+2026-12-23 23:03:15,275 | INFO | shoppulse.pipeline | TACHE quality : succes en 1.51s
+2026-12-23 23:03:15,284 | INFO | shoppulse.pipeline | CHECKPOINT : etape quality terminee et memorisee
+2026-12-23 23:03:15,308 | INFO | shoppulse.pipeline | QUALITE : score=96.09 porte=PASSED
+2026-12-23 23:03:15,319 | INFO | shoppulse.pipeline | TACHE gold : debut (tentative 1/3, processus separe)
+2026-12-23 23:03:17,094 | INFO | shoppulse.pipeline | TACHE gold : succes en 1.77s
+2026-12-23 23:03:17,102 | INFO | shoppulse.pipeline | CHECKPOINT : etape gold terminee et memorisee
+2026-12-23 23:03:17,108 | INFO | shoppulse.pipeline | PIPELINE : succes en 6.76s
+2026-12-23 23:03:22,688 | INFO | shoppulse.pipeline | ELT : 635 lignes brutes chargees en staging, 540 lignes propres apres transformation SQL (ETL Gold : 540)
+2026-12-23 23:03:30,344 | INFO | shoppulse.pipeline | BACKFILL 2026-12-20 : 19 lignes supprimees, 19 lignes retraitees
+2026-12-23 23:03:30,349 | INFO | shoppulse.pipeline | BACKFILL 2026-12-21 : 16 lignes supprimees, 16 lignes retraitees
+2026-12-23 23:03:30,353 | INFO | shoppulse.pipeline | BACKFILL 2026-12-22 : 18 lignes supprimees, 18 lignes retraitees
+2026-12-23 23:21:21,289 | INFO | shoppulse.pipeline | PIPELINE : debut (retries=2, timeout=120s, resume=False)
+2026-12-23 23:21:21,294 | INFO | shoppulse.pipeline | TACHE bronze : debut (tentative 1/3, processus separe)
+2026-12-23 23:21:23,050 | INFO | shoppulse.pipeline | TACHE bronze : succes en 1.75s
+2026-12-23 23:21:23,053 | INFO | shoppulse.pipeline | CHECKPOINT : etape bronze terminee et memorisee
+2026-12-23 23:21:23,091 | INFO | shoppulse.pipeline | TACHE silver : debut (tentative 1/3, processus separe)
+2026-12-23 23:21:24,575 | INFO | shoppulse.pipeline | CONTRAT products : schema conforme (version 1.0)
+2026-12-23 23:21:24,584 | INFO | shoppulse.pipeline | CONTRAT customers : schema conforme (version 1.0)
+2026-12-23 23:21:24,600 | WARNING | shoppulse.pipeline | CONTRAT [orders] colonne order_timestamp : 8 date(s) illisible(s)
+2026-12-23 23:21:24,623 | INFO | shoppulse.pipeline | CONTRAT events : schema conforme (version 1.0)
+2026-12-23 23:21:24,807 | INFO | shoppulse.pipeline | TACHE silver : succes en 1.72s
+2026-12-23 23:21:24,810 | INFO | shoppulse.pipeline | CHECKPOINT : etape silver terminee et memorisee
+2026-12-23 23:21:24,862 | INFO | shoppulse.pipeline | TACHE quality : debut (tentative 1/3, processus separe)
+2026-12-23 23:21:26,445 | INFO | shoppulse.pipeline | TACHE quality : succes en 1.58s
+2026-12-23 23:21:26,455 | INFO | shoppulse.pipeline | CHECKPOINT : etape quality terminee et memorisee
+2026-12-23 23:21:26,550 | INFO | shoppulse.pipeline | QUALITE : score=96.09 porte=PASSED
+2026-12-23 23:21:26,559 | INFO | shoppulse.pipeline | TACHE gold : debut (tentative 1/3, processus separe)
+2026-12-23 23:21:28,370 | INFO | shoppulse.pipeline | TACHE gold : succes en 1.81s
+2026-12-23 23:21:28,374 | INFO | shoppulse.pipeline | CHECKPOINT : etape gold terminee et memorisee
+2026-12-23 23:21:28,381 | INFO | shoppulse.pipeline | PIPELINE : succes en 7.09s

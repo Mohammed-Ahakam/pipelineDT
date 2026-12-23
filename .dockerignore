@@ -1,0 +1,24 @@
+# Version control & CI
+.git
+.gitignore
+.github
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime data volume (mounted in compose; never bake into the image)
+data/
+logs/
+data_test/
+
+# Secrets & local env
+.env
+
+# Tests & docs are not needed inside the runtime image
+tests/
+*.md

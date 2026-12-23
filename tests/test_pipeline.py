@@ -25,6 +25,10 @@ class TestDataOpsPipeline(unittest.TestCase):
         cls.gold = cls.test_dir / "gold"
         cls.db_path = cls.gold / "test_dw.db"
 
+        # Repartir d'un sandbox vide : un run precedent interrompu (fichier
+        # verrouille sous Windows) ne doit pas polluer les comptages.
+        if cls.test_dir.exists():
+            shutil.rmtree(cls.test_dir)
         for folder in (cls.incoming, cls.bronze, cls.silver, cls.gold):
             folder.mkdir(parents=True, exist_ok=True)
 

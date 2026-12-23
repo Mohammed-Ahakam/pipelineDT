@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+from contextlib import closing
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
@@ -210,7 +211,7 @@ def pipeline_status() -> Dict[str, Any]:
                             "fact_orders": 0, "fact_web_events": 0, "revenue": 0}
     elt: Dict[str, Any] = {"raw_loaded": None, "clean_orders": None}
     try:
-        with sqlite3.connect(str(settings.gold_db_path)) as conn:
+        with closing(sqlite3.connect(str(settings.gold_db_path))) as conn:
             tables = {r[0] for r in conn.execute(
                 "SELECT name FROM sqlite_master WHERE type='table'")}
             for table in ("dim_products", "dim_customers", "fact_orders", "fact_web_events"):

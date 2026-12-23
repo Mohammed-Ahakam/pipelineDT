@@ -19,11 +19,12 @@ data/gold/*
 !data/bronze/.gitkeep
 !data/silver/.gitkeep
 !data/gold/.gitkeep
-logs/*.log
+logs/*
 !logs/.gitkeep
 
 # Test sandbox
 data_test/
+data_test_features/
 
 # OS / IDE
 .DS_Store

@@ -9,6 +9,7 @@ pipeline les traite comme n'importe quel fichier entrant.
 from __future__ import annotations
 
 import json
+from contextlib import closing
 import sqlite3
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -44,12 +45,13 @@ def init_source_db(rows: int = 30) -> Path:
             qty, price, round(qty * price, 2), "card", "completed",
             (now - timedelta(days=i % 10)).isoformat(),
         ))
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn:
         conn.execute("""CREATE TABLE source_orders (
             id INTEGER PRIMARY KEY, order_id TEXT, customer_id TEXT, product_id TEXT,
             quantity INTEGER, unit_price REAL, total_amount REAL,
             payment_method TEXT, status TEXT, order_timestamp TEXT)""")
         conn.executemany("INSERT INTO source_orders VALUES (?,?,?,?,?,?,?,?,?,?)", records)
+        conn.commit()
     if _state_path().exists():
         _state_path().unlink()
     setup_logging().info("SQL SOURCE : base de demonstration creee (%d lignes) : %s", rows, path)
@@ -70,7 +72,7 @@ def ingest_from_sql(limit: Optional[int] = None) -> Dict[str, Any]:
     if limit:
         query += " LIMIT ?"
         params = (last_id, limit)
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn:
         df = pd.read_sql_query(query, conn, params=params)
     if df.empty:
         log.info("INGESTION SQL : aucune nouvelle ligne (dernier id extrait = %d)", last_id)

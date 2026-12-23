@@ -8,6 +8,7 @@ manquante ou corrigee sans toucher aux autres jours.
 from __future__ import annotations
 
 import sqlite3
+from contextlib import closing
 from datetime import date, timedelta
 from typing import Any, Dict, List
 
@@ -29,7 +30,7 @@ def backfill(start: date, end: date) -> Dict[str, Any]:
     df["_day"] = pd.to_datetime(df["order_timestamp"], utc=True).dt.date
     engine = GoldWarehouseEngine()
     results: List[Dict[str, Any]] = []
-    with sqlite3.connect(settings.gold_db_path) as conn:
+    with closing(sqlite3.connect(settings.gold_db_path)) as conn:
         day = start
         while day <= end:
             day_df = df[df["_day"] == day]

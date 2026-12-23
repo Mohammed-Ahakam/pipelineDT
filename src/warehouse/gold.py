@@ -11,6 +11,7 @@ Gold layer always reflects the latest clean state (idempotent).
 """
 
 import sqlite3
+from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List
@@ -118,13 +119,20 @@ class GoldWarehouseEngine:
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self._init_schema()
 
-    def _get_connection(self) -> sqlite3.Connection:
+    @contextmanager
+    def _connection(self):
+        # Fermeture explicite : "with sqlite3.connect(...)" ne ferme pas la
+        # connexion, et Windows refuse alors de supprimer le fichier .db.
         conn = sqlite3.connect(str(self.db_path))
         conn.row_factory = sqlite3.Row
-        return conn
+        try:
+            yield conn
+            conn.commit()
+        finally:
+            conn.close()
 
     def _init_schema(self) -> None:
-        with self._get_connection() as conn:
+        with self._connection() as conn:
             conn.executescript(SCHEMA_SQL)
             conn.commit()
 
@@ -279,7 +287,7 @@ class GoldWarehouseEngine:
 
     def build_all(self) -> Dict[str, int]:
         """Execute a full, idempotent Gold warehouse refresh."""
-        with self._get_connection() as conn:
+        with self._connection() as conn:
             self._clear_facts(conn)
             counts = {
                 "dim_products": self.load_products(conn),
@@ -297,7 +305,7 @@ class GoldWarehouseEngine:
         Retourne l'etat avant/apres et le nombre de lignes pour cet identifiant,
         afin de demontrer qu'aucun doublon n'est cree.
         """
-        with self._get_connection() as conn:
+        with self._connection() as conn:
             before = conn.execute(
                 "SELECT customer_id, full_name, email, segment FROM dim_customers "
                 "WHERE customer_id = ?", (customer["customer_id"],)).fetchone()

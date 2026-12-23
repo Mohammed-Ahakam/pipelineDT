@@ -4,6 +4,7 @@ Streaming, contrats, reprise/checkpoint, retry, timeout, ingestion SQL,
 ingestion API, UPSERT, ELT et backfill.
 """
 import shutil
+from contextlib import closing
 import sqlite3
 import time
 import unittest
@@ -16,7 +17,8 @@ import pandas as pd
 from config.settings import settings
 from src.contracts import validate_contract
 from src.orchestration.reliability import (Checkpoint, TaskTimeoutError,
-                                          run_command_task, run_task)
+                                          close_logging, run_command_task,
+                                          run_task)
 
 
 class TestMandatoryFeatures(unittest.TestCase):
@@ -40,6 +42,7 @@ class TestMandatoryFeatures(unittest.TestCase):
 
     @classmethod
     def tearDownClass(cls):
+        close_logging()
         for name, value in cls.saved.items():
             setattr(settings, name, value)
         if cls.root.exists():
@@ -163,11 +166,12 @@ class TestMandatoryFeatures(unittest.TestCase):
         orders.head(1).to_csv(settings.silver_dir / "silver_orders.csv", index=False)
         from src.warehouse.gold import GoldWarehouseEngine
         GoldWarehouseEngine(db_path=settings.gold_db_path, silver_dir=settings.silver_dir)
-        with sqlite3.connect(settings.gold_db_path) as conn:
+        with closing(sqlite3.connect(settings.gold_db_path)) as conn:
             conn.execute("INSERT OR IGNORE INTO dim_products VALUES ('PROD-101','P','Cat',10.0)")
             conn.execute("INSERT OR IGNORE INTO dim_customers VALUES "
                          "('CUST-9999','Test','t@example.com','Morocco','regular','')")
             conn.execute("DELETE FROM fact_orders")
+            conn.commit()
         from src.warehouse.elt import run_elt
         elt = run_elt()
         self.assertEqual(elt["raw_loaded"], 2)
@@ -184,8 +188,8 @@ class TestMandatoryFeatures(unittest.TestCase):
         client = TestClient(app)
         page = client.get("/")
         self.assertEqual(page.status_code, 200)
-        self.assertIn("Parcours des donnees", page.text)
-        self.assertIn("Fonctionnalites du cahier des charges", page.text)
+        self.assertIn("Parcours des données", page.text)
+        self.assertIn("Fonctionnalités du cahier des charges", page.text)
         self.assertIn("Journal du pipeline", page.text)
         status = client.get("/api/v1/pipeline/status")
         self.assertEqual(status.status_code, 200)

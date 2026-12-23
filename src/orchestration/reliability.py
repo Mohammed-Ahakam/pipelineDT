@@ -21,15 +21,24 @@ from config.settings import settings
 
 logger = logging.getLogger("shoppulse.pipeline")
 _configured = False
+_configured_path = None
 
 
 def setup_logging() -> logging.Logger:
-    global _configured
-    if _configured:
+    global _configured, _configured_path
+    log_path = settings.logs_dir / "pipeline.log"
+    if _configured and _configured_path == log_path:
         return logger
+    if _configured:
+        # Le dossier de logs a change (ex. sandbox de tests) : fermer les
+        # anciens handlers, sinon Windows garde pipeline.log verrouille.
+        for handler in list(logger.handlers):
+            logger.removeHandler(handler)
+            handler.close()
+        _configured = False
     settings.logs_dir.mkdir(parents=True, exist_ok=True)
     formatter = logging.Formatter("%(asctime)s | %(levelname)s | %(name)s | %(message)s")
-    file_handler = logging.FileHandler(settings.logs_dir / "pipeline.log", encoding="utf-8")
+    file_handler = logging.FileHandler(log_path, encoding="utf-8")
     file_handler.setFormatter(formatter)
     console_handler = logging.StreamHandler()
     console_handler.setFormatter(formatter)
@@ -38,7 +47,18 @@ def setup_logging() -> logging.Logger:
     logger.addHandler(console_handler)
     logger.propagate = False
     _configured = True
+    _configured_path = log_path
     return logger
+
+
+def close_logging() -> None:
+    """Ferme les handlers de log (libere pipeline.log sous Windows)."""
+    global _configured, _configured_path
+    for handler in list(logger.handlers):
+        logger.removeHandler(handler)
+        handler.close()
+    _configured = False
+    _configured_path = None
 
 
 class TaskTimeoutError(TimeoutError):
